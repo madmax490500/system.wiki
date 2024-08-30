@@ -8,7 +8,7 @@ I wrote about server system and SRE related article.
 ***
 
 * My objective for 2024
-  * Understanding kubernetes (k8s, k3s)
+  * Understanding kubernetes istio
   * Improve prometheus monitoring
   * Do better CI/CD pipeline
 
